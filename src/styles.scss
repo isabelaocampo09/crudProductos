@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Mono:wght@300;400;500&display=swap');
+ 
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ 
+:root {
+  --gbg:        #0d0b08;
+  --surface:   #151210;
+  --panel:     #1c1815;
+  --border:    #2e2720;
+  --gold:      #c9a84c;
+  --gold-dim:  #7a622a;
+  --text:      #e8dcc8;
+  --muted:     #6b5e4a;
+  --danger:    #b04040;
+  --danger-h:  #d05050;
+  --radius:    4px;
+}
+ 
+html, body {
+  height: 100%;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: 'DM Mono', monospace;
+  -webkit-font-smoothing: antialiased;
+}
+ 
+::selection {
+  background: var(--gold);
+  color: var(--bg);
+}
+ 
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 2px;
+}

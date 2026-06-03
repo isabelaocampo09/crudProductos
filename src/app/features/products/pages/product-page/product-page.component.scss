@@ -1,0 +1,55 @@
+.container {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+ 
+  .left {
+    width: 58%;
+    border-right: 1px solid var(--border);
+    padding: 48px 40px;
+    overflow-y: auto;
+    position: relative;
+ 
+    &::before {
+      content: 'INVENTARIO';
+      position: absolute;
+      top: 48px;
+      left: 40px;
+      font-family: 'DM Mono', monospace;
+      font-size: 10px;
+      letter-spacing: 0.35em;
+      color: var(--gold);
+      opacity: 0.7;
+    }
+  }
+ 
+  .right {
+    width: 42%;
+    padding: 48px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--surface);
+    position: relative;
+ 
+    &::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold-dim), transparent);
+    }
+ 
+    &::after {
+      content: 'REGISTRO';
+      position: absolute;
+      top: 48px;
+      left: 40px;
+      font-family: 'DM Mono', monospace;
+      font-size: 10px;
+      letter-spacing: 0.35em;
+      color: var(--gold);
+      opacity: 0.7;
+    }
+  }
+}

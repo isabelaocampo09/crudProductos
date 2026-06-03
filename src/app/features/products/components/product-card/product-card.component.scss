@@ -1,0 +1,85 @@
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--border);
+  position: relative;
+  cursor: default;
+  transition: background 0.2s;
+  animation: slideIn 0.3s ease both;
+ 
+  @keyframes slideIn {
+    from {
+      opacity: 0;
+      transform: translateX(-10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+ 
+  &::before {
+    content: '';
+    position: absolute;
+    left: -40px;
+    right: -40px;
+    top: 0; bottom: 0;
+    background: var(--panel);
+    opacity: 0;
+    transition: opacity 0.2s;
+    z-index: 0;
+  }
+ 
+  &:hover::before {
+    opacity: 1;
+  }
+ 
+  .nombre,
+  .precio,
+  button {
+    position: relative;
+    z-index: 1;
+  }
+ 
+  .nombre {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--text);
+    letter-spacing: 0.01em;
+    flex: 1;
+  }
+ 
+  .precio {
+    font-family: 'DM Mono', monospace;
+    font-size: 13px;
+    color: var(--gold);
+    letter-spacing: 0.05em;
+    margin-right: 24px;
+    font-weight: 500;
+  }
+ 
+  button {
+    background: none;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    color: var(--muted);
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    cursor: pointer;
+    transition: border-color 0.2s, color 0.2s, background 0.2s;
+    flex-shrink: 0;
+ 
+    &:hover {
+      background-color: var(--danger);
+      border-color: var(--danger);
+      color: var(--text);
+    }
+  }
+}
